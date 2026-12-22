@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#192032">
+  <meta name="description" content="An interactive winter folktale set in a Ukrainian village.">
+  <title>Dykanka — Night Before Christmas</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="music.js" defer></script>
+  <script src="quests.js" defer></script>
+  <script src="game.js" defer></script>
+</head>
+<body>
+  <main id="game" class="game" aria-label="Dykanka Christmas adventure">
+    <div class="backdrop" id="backdrop"></div>
+    <div id="snow" class="snow" aria-hidden="true"></div>
+    <div class="vignette"></div>
+    <header class="topbar">
+      <button id="home" class="wordmark" type="button" aria-label="Return to title"><span class="star-mark" aria-hidden="true">✷</span><span>DYKANKA</span></button>
+      <div class="progress" id="progress" hidden></div>
+      <div class="header-actions">
+        <button id="music-toggle" class="music-toggle" type="button" aria-pressed="false" aria-label="Turn music on"><span class="music-note" aria-hidden="true">♫</span></button>
+        <button class="restart" id="restart" type="button" hidden></button>
+        <div class="languages" role="group" aria-label="Language">
+          <button type="button" id="en" aria-pressed="true" lang="en">EN</button>
+          <button type="button" id="uk" aria-pressed="false" lang="uk">UA</button>
+        </div>
+      </div>
+    </header>
+    <section id="screen" class="screen" tabindex="-1"></section>
+    <div id="sr-status" class="sr-only" role="status" aria-live="polite"></div>
+  </main>
+</body>
+</html>
